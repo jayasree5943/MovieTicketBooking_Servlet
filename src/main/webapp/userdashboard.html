@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- COLORFUL CSS (HTML STRUCTURE UNCHANGED) -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+            color: #1f2933;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #020617, #1e293b, #312e81);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            font-weight: bold;
+            color: #facc15;
+        }
+
+        .nav-links a {
+            color: #e5e7eb;
+            margin-right: 12px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .navbar-center input {
+            padding: 7px 14px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            width: 240px;
+        }
+
+        .navbar-right {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .admin-pill {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: white;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            padding: 30px 50px 15px;
+            font-size: 24px;
+            color: #1e40af;
+        }
+
+        /* TABLE CONTAINER */
+        .table-container {
+            background: white;
+            margin: 0 50px 50px;
+            border-radius: 14px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            color: white;
+        }
+
+        th, td {
+            padding: 14px 16px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background-color: #eef2ff;
+        }
+
+        /* ROLE BADGES */
+        .role-admin {
+            color: #7c2d12;
+            font-weight: bold;
+        }
+
+        .role-theatre {
+            color: #1d4ed8;
+            font-weight: bold;
+        }
+
+        .role-user {
+            color: #047857;
+            font-weight: bold;
+        }
+
+        /* ACTIONS */
+        select {
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid #c7d2fe;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+
+        .btn-update {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            color: white;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .btn-update:hover {
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(90deg, #020617, #1e293b);
+            color: #cbd5f5;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px;
+                padding: 14px 20px;
+            }
+
+            .navbar-center input {
+                width: 100%;
+            }
+
+            .page-title,
+            .table-container {
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <div class="brand">🎬 Movie Ticket Booking</div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">My Bookings</a>
+                <a href="#">Admin</a>
+            </nav>
+        </div>
+
+        <div class="navbar-center">
+            <input type="text" placeholder="Search movies...">
+        </div>
+
+        <div class="navbar-right">
+            Welcome, sree
+            <span class="admin-pill">Admin</span>
+        </div>
+    </header>
+
+    <!-- TITLE -->
+    <h2 class="page-title">Admin Dashboard</h2>
+
+    <!-- USERS TABLE -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>admin</td>
+                    <td>admin@example.com</td>
+                    <td class="role-admin">APPLICATION_ADMIN</td>
+                    <td>
+                        <select>
+                            <option>Normal User</option>
+                            <option>Theatre Admin</option>
+                        </select><br>
+                        <button class="btn-update">Update</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>theatre_admin</td>
+                    <td>theatre@example.com</td>
+                    <td class="role-theatre">THEATRE_ADMIN</td>
+                    <td>
+                        <select>
+                            <option>Theatre Admin</option>
+                            <option>Normal User</option>
+                        </select><br>
+                        <button class="btn-update">Update</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>user1</td>
+                    <td>user1@example.com</td>
+                    <td class="role-user">NORMAL_USER</td>
+                    <td>
+                        <select>
+                            <option>Normal User</option>
+                            <option>Theatre Admin</option>
+                        </select><br>
+                        <button class="btn-update">Update</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Jaya sree</td>
+                    <td>jayasree@gmail.com</td>
+                    <td class="role-user">NORMAL_USER</td>
+                    <td>
+                        <select>
+                            <option>Normal User</option>
+                            <option>Theatre Admin</option>
+                        </select><br>
+                        <button class="btn-update">Update</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Sree</td>
+                    <td>sree@gmail.com</td>
+                    <td class="role-admin">APPLICATION_ADMIN</td>
+                    <td>
+                        <select>
+                            <option>Normal User</option>
+                            <option>Theatre Admin</option>
+                        </select><br>
+                        <button class="btn-update">Update</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 YP Movie Ticket Booking. All rights reserved.
+    </footer>
+
+</body>
+</html>

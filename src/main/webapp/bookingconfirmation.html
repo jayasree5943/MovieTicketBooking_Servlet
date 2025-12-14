@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Confirmation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- COLORFUL CSS (HTML STRUCTURE UNCHANGED) -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+            color: #1f2933;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #020617, #1e293b, #312e81);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            font-weight: bold;
+            color: #facc15;
+        }
+
+        .nav-links a {
+            color: #e5e7eb;
+            margin-right: 12px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .navbar-center input {
+            padding: 7px 14px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            width: 240px;
+        }
+
+        .navbar-right {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .user-pill {
+            background: linear-gradient(90deg, #22c55e, #16a34a);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: white;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            padding: 30px 50px 10px;
+            font-size: 24px;
+            color: #1e40af;
+            text-align: center;
+        }
+
+        /* CONFIRMATION CARD */
+        .confirmation-container {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0 60px;
+        }
+
+        .confirmation-card {
+            background: white;
+            width: 420px;
+            border-radius: 14px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            padding: 14px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card-body {
+            padding: 24px;
+            text-align: center;
+        }
+
+        .card-body p {
+            font-size: 14px;
+            margin: 10px 0;
+            color: #475569;
+        }
+
+        .booking-id {
+            font-size: 16px;
+            font-weight: bold;
+            color: #0f172a;
+        }
+
+        .amount {
+            font-weight: bold;
+            color: #16a34a;
+        }
+
+        /* BUTTON */
+        .download-btn {
+            margin-top: 20px;
+        }
+
+        .download-btn button {
+            background: linear-gradient(90deg, #22c55e, #16a34a);
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .download-btn button:hover {
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(90deg, #020617, #1e293b);
+            color: #cbd5f5;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px;
+                padding: 14px 20px;
+            }
+
+            .navbar-center input {
+                width: 100%;
+            }
+
+            .confirmation-card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <div class="brand">🎬 Movie Ticket Booking</div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">My Bookings</a>
+            </nav>
+        </div>
+
+        <div class="navbar-center">
+            <input type="text" placeholder="Search movies...">
+        </div>
+
+        <div class="navbar-right">
+            Welcome, Jaya sree
+            <span class="user-pill">User</span>
+        </div>
+    </header>
+
+    <!-- TITLE -->
+    <h2 class="page-title">Booking Confirmation</h2>
+
+    <!-- CONFIRMATION CARD -->
+    <div class="confirmation-container">
+        <div class="confirmation-card">
+            <div class="card-header">Booking Confirmation</div>
+
+            <div class="card-body">
+                <p class="booking-id">Booking ID: 5</p>
+                <p>Show ID: 2</p>
+                <p>Total Amount: <span class="amount">$11.99</span></p>
+                <p>Booking Time: 2025-11-25 19:38:58.0</p>
+
+                <div class="download-btn">
+                    <button>Download Ticket</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 YP Movie Ticket Booking. All rights reserved.
+    </footer>
+
+</body>
+</html>

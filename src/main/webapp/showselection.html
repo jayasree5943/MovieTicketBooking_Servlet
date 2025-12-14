@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Show Selection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS ONLY (HTML STRUCTURE KEPT SIMPLE) -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+            color: #1f2933;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #020617, #1e293b, #312e81);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            font-weight: bold;
+            color: #facc15;
+        }
+
+        .nav-links a {
+            color: #e5e7eb;
+            margin-right: 12px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .navbar-center input {
+            padding: 7px 14px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            width: 240px;
+        }
+
+        .navbar-right {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .user-pill {
+            background: linear-gradient(90deg, #22c55e, #16a34a);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            padding: 30px 50px 15px;
+            font-size: 24px;
+            color: #1e40af;
+        }
+
+        /* TABLE CONTAINER */
+        .table-container {
+            background: white;
+            margin: 0 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            color: white;
+        }
+
+        th, td {
+            padding: 14px 16px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #16a34a;
+        }
+
+        .select-btn {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .select-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(90deg, #020617, #1e293b);
+            color: #cbd5f5;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px;
+                padding: 14px 20px;
+            }
+
+            .navbar-center input {
+                width: 100%;
+            }
+
+            .page-title,
+            .table-container {
+                margin: 20px;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <div class="brand">🎬 Movie Ticket Booking</div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">My Bookings</a>
+            </nav>
+        </div>
+
+        <div class="navbar-center">
+            <input type="text" placeholder="Search movies...">
+        </div>
+
+        <div class="navbar-right">
+            Welcome, Jaya sree
+            <span class="user-pill">User</span>
+        </div>
+    </header>
+
+    <!-- TITLE -->
+    <h2 class="page-title">Select Show for Movie</h2>
+
+    <!-- SHOW SELECTION TABLE -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Theatre</th>
+                    <th>Screen</th>
+                    <th>Start Time</th>
+                    <th>End Time</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>PVR Cinemas</td>
+                    <td>Screen 1</td>
+                    <td>2025-11-02 11:00</td>
+                    <td>2025-11-02 13:28</td>
+                    <td class="price">$11.99</td>
+                    <td><button class="select-btn">Select Seats</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 YP Movie Ticket Booking. All rights reserved.
+    </footer>
+
+</body>
+</html>

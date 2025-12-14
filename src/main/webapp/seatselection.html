@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seat Selection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- COLORFUL CSS (HTML STRUCTURE NOT CHANGED) -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eef2ff, #fdf4ff, #fff7ed);
+            color: #1f2933;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #020617, #1e293b, #312e81);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            font-weight: bold;
+            color: #facc15;
+        }
+
+        .nav-links a {
+            color: #e5e7eb;
+            margin-right: 12px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .navbar-center input {
+            padding: 7px 14px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            width: 240px;
+        }
+
+        .navbar-right {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .user-pill {
+            background: linear-gradient(90deg, #22c55e, #16a34a);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: white;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            padding: 30px 50px 10px;
+            font-size: 24px;
+            color: #1e40af;
+            text-align: center;
+        }
+
+        /* SCREEN LABEL */
+        .screen-label {
+            text-align: center;
+            margin: 20px auto 30px;
+            width: 70%;
+            padding: 8px;
+            background: linear-gradient(90deg, #e5e7eb, #f8fafc);
+            border-radius: 8px;
+            font-weight: bold;
+            color: #334155;
+            letter-spacing: 1px;
+        }
+
+        /* SEATS */
+        .seats-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .seat {
+            width: 36px;
+            height: 36px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .seat.available {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+        }
+
+        .seat.booked {
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            cursor: not-allowed;
+        }
+
+        .seat:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* BUTTON */
+        .action-btn {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .action-btn button {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .action-btn button:hover {
+            opacity: 0.9;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(90deg, #020617, #1e293b);
+            color: #cbd5f5;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px;
+                padding: 14px 20px;
+            }
+
+            .navbar-center input {
+                width: 100%;
+            }
+
+            .screen-label {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <div class="brand">🎬 Movie Ticket Booking</div>
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">My Bookings</a>
+            </nav>
+        </div>
+
+        <div class="navbar-center">
+            <input type="text" placeholder="Search movies...">
+        </div>
+
+        <div class="navbar-right">
+            Welcome, Jaya sree
+            <span class="user-pill">User</span>
+        </div>
+    </header>
+
+    <!-- TITLE -->
+    <h2 class="page-title">Select Seats for Show</h2>
+
+    <!-- SCREEN -->
+    <div class="screen-label">SCREEN</div>
+
+    <!-- SEATS -->
+    <div class="seats-container">
+        <div class="seat booked">A1</div>
+        <div class="seat available">A2</div>
+        <div class="seat available">A3</div>
+        <div class="seat available">A4</div>
+        <div class="seat available">A5</div>
+        <div class="seat available">B1</div>
+        <div class="seat available">B2</div>
+        <div class="seat available">B3</div>
+        <div class="seat available">B4</div>
+        <div class="seat available">B5</div>
+    </div>
+
+    <!-- ACTION BUTTON -->
+    <div class="action-btn">
+        <button>Book Selected Seats</button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 YP Movie Ticket Booking. All rights reserved.
+    </footer>
+
+</body>
+</html>
